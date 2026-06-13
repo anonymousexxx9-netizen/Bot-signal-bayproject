@@ -1,0 +1,72 @@
+{
+  "signals": [
+    {
+      "id": "a9cf1184",
+      "type": "SELL",
+      "time": "2026-06-10 05:15:00",
+      "entry": 4264.02,
+      "sl": 4277.91,
+      "tp1": 4243.19,
+      "tp2": 4229.3,
+      "tp3": 4208.46,
+      "atr": 5.36,
+      "outcome": "TP3",
+      "tp1_hit": true,
+      "tp2_hit": true,
+      "tp3_hit": true,
+      "sl_hit": false,
+      "close_time": "2026-06-10 18:20:00"
+    },
+    {
+      "id": "cc3ebaf3",
+      "type": "SELL",
+      "time": "2026-06-10 05:15:00",
+      "entry": 4264.02,
+      "sl": 4277.91,
+      "tp1": 4243.19,
+      "tp2": 4229.3,
+      "tp3": 4208.46,
+      "atr": 5.36,
+      "outcome": "TP3",
+      "tp1_hit": true,
+      "tp2_hit": true,
+      "tp3_hit": true,
+      "sl_hit": false,
+      "close_time": "2026-06-10 18:25:00"
+    },
+    {
+      "id": "06b8e1f0",
+      "type": "SELL",
+      "time": "2026-06-10 05:15:00",
+      "entry": 4264.02,
+      "sl": 4277.91,
+      "tp1": 4243.19,
+      "tp2": 4229.3,
+      "tp3": 4208.46,
+      "atr": 5.36,
+      "outcome": "TP3",
+      "tp1_hit": true,
+      "tp2_hit": true,
+      "tp3_hit": true,
+      "sl_hit": false,
+      "close_time": "2026-06-10 18:25:00"
+    },
+    {
+      "id": "3a7166ba",
+      "type": "BUY",
+      "time": "2026-06-10 23:40:00",
+      "entry": 4157.8,
+      "sl": 4130.55,
+      "tp1": 4198.67,
+      "tp2": 4225.92,
+      "tp3": 4266.79,
+      "atr": 11.87,
+      "outcome": "SL",
+      "tp1_hit": false,
+      "tp2_hit": false,
+      "tp3_hit": false,
+      "sl_hit": true,
+      "close_time": "2026-06-11 00:55:00"
+    }
+  ]
+}
